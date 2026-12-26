@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suudi Arapçası sözlüğü</title>
+<meta name="description" content="Suudi lehçesi Arapça–Türkçe cep sözlüğü: 1000 günlük kelime, internetsiz çalışır.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e5a3c">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sözlük">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f0e3,#0f1d17);--card:light-dark(#fffaf1,#15261e);--ink:light-dark(#1f1a12,#efe6d4);
+--mute:light-dark(#6b604f,#a8b4a8);--line:light-dark(#e7dbc4,#243a2f);--acc:light-dark(#b24c17,#f29a62);
+--grn:light-dark(#0e5a3c,#0a3d29);--chip:light-dark(#efe4cf,#1c3027)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--grn);color:#fdf6e8;position:relative;overflow:hidden;padding:26px 16px 46px}
+header .in{max-width:720px;margin:0 auto;position:relative;z-index:1}
+h1{font-size:clamp(32px,9vw,46px);line-height:1.05;margin:0 0 8px;font-weight:700}
+header p{margin:0;font-size:16px;opacity:.9}
+header svg{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:46px}
+details{max-width:720px;margin:0 auto;padding:0 16px}
+summary{cursor:pointer;padding:12px 0;font-weight:500;color:var(--acc);min-height:44px;display:flex;align-items:center}
+summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.key{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:4px 0 14px;font-size:15px}
+.key b{color:var(--acc);font-weight:500}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:720px;margin:0 auto;padding:10px 16px 8px}
+#q{width:100%;font:16px Rubik,system-ui,sans-serif;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:46px}
+#q:focus{outline:none;border-color:var(--acc)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;font:500 15px Rubik,system-ui,sans-serif;border:0;border-radius:22px;padding:0 15px;min-height:40px;background:var(--chip);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--grn);color:#fdf6e8}
+.chips button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.meta{font-size:14px;color:var(--mute);padding-top:4px}
+main{max-width:720px;margin:0 auto;padding:0 0 40px}
+h2{font-size:15px;font-weight:500;color:var(--mute);margin:0;padding:18px 16px 6px;border-bottom:1px solid var(--line)}
+.r{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:4px 12px;align-items:center;padding:10px 4px 10px 16px;border-bottom:1px solid var(--line);background:var(--card)}
+.r.say{cursor:pointer}
+.tr{font-size:17px;font-weight:500;line-height:1.3}
+.ok{font-size:16px;color:var(--acc);line-height:1.35;margin-top:2px}
+.ar{font:700 25px/1.5 "Noto Naskh Arabic","Geeza Pro",serif;direction:rtl;text-align:right;max-width:48vw}
+@media(min-width:600px){.ar{max-width:300px}}
+.st{width:44px;height:44px;border:0;background:none;color:var(--mute);cursor:pointer;display:grid;place-items:center;border-radius:10px;padding:0}
+.st svg{width:22px;height:22px}
+.st[aria-pressed=true]{color:var(--acc)}
+.st[aria-pressed=true] path{fill:currentColor}
+.st:focus-visible{outline:2px solid var(--acc)}
+.empty{padding:40px 16px;text-align:center;color:var(--mute)}
+.note{position:fixed;left:16px;right:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:9;max-width:520px;margin:0 auto;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-size:15px}
+.note[hidden]{display:none}
+footer{max-width:720px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+<div class="in">
+<h1>Suudi Arapçası</h1>
+<p>1000 günlük kelime · A1–A2 · ağırlık fiillerde</p>
+</div>
+<svg viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C60 10 110 12 170 28 S290 44 400 18 V46 H0Z" fill="#c9a96b" opacity=".45"/><path d="M0 40 C80 22 150 26 220 38 S330 44 400 32 V46 H0Z" fill="var(--bg)"/></svg>
+</header>
+
+<details>
+<summary>Okunuş rehberi</summary>
+<div class="key">
+<b>'</b><span>ع harfi: boğazı sıkarak söylenen kısa bir duraklama/ses (ör. 'ala).</span>
+<b>â î û</b><span>Uzun ünlüler: sesi biraz uzat (râh = raaah).</span>
+<b>g</b><span>ق harfi: Suudi lehçesinde çoğunlukla Türkçedeki “g” gibi okunur (gahve).</span>
+<b>ğ</b><span>غ harfi: gırtlaktan, hafif hırıltılı “ğ” (Fransız r'sine yakın).</span>
+<b>h</b><span>ه, ح ve خ: ح nefesli ve sert “h”, خ hırıltılı “h”. Hangisi olduğunu Arapça yazılıştan görebilirsin.</span>
+<b>c ş</b><span>ج = c, ش = ş (Türkçedeki gibi).</span>
+<b>v</b><span>و harfi: dudakları yuvarlayarak, İngilizce “w”ye yakın.</span>
+<b>s z d t</b><span>ث ص → s; ذ ظ → z; ض → d; ط → t. Kalın olanları ağzı biraz açarak söyle.</span>
+<b>çift harf</b><span>Şeddeli harf: üzerine basarak iki kez söyle (habb, sallam).</span>
+<b>fiiller</b><span>Önce geçmiş zaman kökü, sonra şimdiki/geniş zaman kökü verildi: râh – yirûh (gitti – gider).</span>
+</div>
+</details>
+
+<div class="bar">
+<div class="in">
+<input id="q" type="search" placeholder="Ara: Türkçe, okunuş ya da Arapça" autocomplete="off" aria-label="Sözlükte ara">
+<div class="chips" id="chips" role="toolbar" aria-label="Konular"></div>
+<div class="meta" id="meta"></div>
+</div>
+</div>
+
+<main id="list"></main>
+<p class="note" id="note" role="status" hidden></p>
+<footer>Satıra dokununca Arapçası sesli okunur (telefonun sessiz modda değilse). Ses gelmezse telefonun ayarlarından Arapça ses indirilebilir. Yıldızladığın kelimeler bu cihazda saklanır. İnternet olmadan da çalışır.</footer>
+
+<script>
+{
+const CATS={v:"Fiiller",i:"Günlük ifadeler",s:"Soru kelimeleri",z:"Zaman",y:"Yer ve yön",e:"Ev",m:"Yemek ve içecek",a:"Alışveriş ve giyim",u:"Şehir ve yol",k:"İnsanlar ve aile",b:"Vücut ve sağlık",f:"Sıfatlar",r:"Renkler ve doğa",d:"Küçük kelimeler"};
+const RAW=`v|راح – يروح|râh – yirûh|gitmek
+v|جا – يجي|câ – yicî|gelmek
+v|أكل – ياكل|akal – yâkil|yemek yemek
+v|شرب – يشرب|şirib – yişrab|içmek
+v|نام – ينام|nâm – yinâm|uyumak
+v|صحى – يصحى|sıha – yıshâ|uyanmak
+v|قام – يقوم|gâm – yigûm|kalkmak, ayağa kalkmak
+v|قعد – يقعد|ga'ad – yig'ud|oturmak; kalmak
+v|وقف – يوقف|vigaf – yôgaf|durmak, ayakta durmak
+v|وقّف – يوقّف|vaggaf – yivaggif|durdurmak; park etmek
+v|مشى – يمشي|mişa – yimşî|yürümek; yola çıkmak
+v|تمشّى – يتمشّى|temeşşa – yitmeşşa|gezinmek, yürüyüşe çıkmak
+v|ركض – يركض|rikad – yirkud|koşmak
+v|دخل – يدخل|dihal – yidhal|girmek
+v|طلع – يطلع|tıla' – yıtla'|çıkmak
+v|طلّع – يطلّع|talla' – yitalli'|çıkarmak
+v|نزل – ينزل|nizal – yinzil|inmek
+v|نزّل – ينزّل|nazzal – yinazzil|indirmek
+v|رجع – يرجع|rica' – yirca'|dönmek, geri gelmek
+v|رجّع – يرجّع|racca' – yiracci'|geri vermek, iade etmek
+v|وصل – يوصل|vesal – yôsal|varmak, ulaşmak
+v|وصّل – يوصّل|vassal – yivassil|birini bir yere bırakmak, ulaştırmak
+v|سافر – يسافر|sâfar – yisâfir|seyahat etmek, yolculuğa çıkmak
+v|ساق – يسوق|sâg – yisûg|araba sürmek
+v|ركب – يركب|rikib – yirkab|binmek
+v|شاف – يشوف|şâf – yişûf|görmek
+v|طالع – يطالع|tâla' – yitâli'|bakmak
+v|تفرّج – يتفرّج|tefarrac – yitfarrac|seyretmek, izlemek
+v|سمع – يسمع|simi' – yisma'|duymak, dinlemek
+v|قال – يقول|gâl – yigûl|söylemek, demek
+v|تكلّم – يتكلّم|tekallam – yitkallam|konuşmak
+v|كلّم – يكلّم|kallam – yikallim|biriyle konuşmak, telefonla aramak
+v|سولف – يسولف|sôlaf – yisôlif|sohbet etmek, laflamak
+v|حكى – يحكي|haka – yihkî|anlatmak, konuşmak
+v|سأل – يسأل|se'el – yis'al|sormak
+v|جاوب – يجاوب|câvab – yicâvib|cevap vermek
+v|ردّ – يردّ|radd – yiridd|cevap vermek; geri çevirmek
+v|نادى – ينادي|nâda – yinâdî|seslenmek, çağırmak
+v|سكت – يسكت|sikat – yiskut|susmak
+v|عرف – يعرف|'irif – yi'rif|bilmek, tanımak
+v|درى – يدري|dera – yidrî|bilmek, haberi olmak
+v|فهم – يفهم|fihim – yifham|anlamak
+v|فكّر – يفكّر|fakkar – yifakkir|düşünmek
+v|تذكّر – يتذكّر|tezakkar – yitzakkar|hatırlamak
+v|نسي – ينسى|nisî – yinsa|unutmak
+v|حفظ – يحفظ|hifaz – yihfaz|ezberlemek; saklamak, korumak
+v|قرا – يقرا|gara – yigra|okumak
+v|كتب – يكتب|kitab – yiktib|yazmak
+v|درس – يدرس|diras – yidris|okumak (okulda), ders çalışmak
+v|تعلّم – يتعلّم|te'allam – yit'allam|öğrenmek
+v|علّم – يعلّم|'allam – yi'allim|öğretmek
+v|شرح – يشرح|şirah – yişrah|açıklamak, anlatmak
+v|ترجم – يترجم|tercam – yitercim|tercüme etmek
+v|نجح – ينجح|nicah – yincah|başarmak, sınavı geçmek
+v|اشتغل – يشتغل|iştağal – yiştağil|çalışmak (iş)
+v|داوم – يداوم|dâvam – yidâvim|işe/okula gitmek, mesaiye gitmek
+v|ساعد – يساعد|sâ'ad – yisâ'id|yardım etmek
+v|استخدم – يستخدم|istahdam – yistahdim|kullanmak
+v|فتح – يفتح|fitah – yiftah|açmak
+v|سكّر – يسكّر|sakkar – yisakkir|kapatmak
+v|شغّل – يشغّل|şağğal – yişağğil|çalıştırmak, açmak (cihaz)
+v|طفّى – يطفّي|taffa – yitaffî|kapatmak (ışık, cihaz), söndürmek
+v|حبّ – يحب|habb – yihibb|sevmek
+v|كره – يكره|kirih – yikrah|sevmemek, nefret etmek
+v|بغى – يبغى|biğa – yibğa|istemek
+v|عجب – يعجب|'iceb – yi'cib|hoşuna gitmek
+v|فضّل – يفضّل|faddal – yifaddil|tercih etmek
+v|اشتاق – يشتاق|iştâg – yiştâg|özlemek
+v|حطّ – يحط|hatt – yihutt|koymak
+v|شال – يشيل|şâl – yişîl|kaldırmak, taşımak, almak
+v|أخذ – ياخذ|ahaz – yâhiz|almak
+v|عطى – يعطي|'ata – yi'tî|vermek
+v|جاب – يجيب|câb – yicîb|getirmek
+v|ودّى – يودّي|vedda – yivaddî|götürmek
+v|أرسل – يرسل|arsal – yirsil|göndermek
+v|استلم – يستلم|istilam – yistilim|teslim almak
+v|شرى – يشري|şera – yişrî|satın almak
+v|باع – يبيع|bâ' – yibî'|satmak
+v|دفع – يدفع|dife' – yidfa'|ödemek
+v|حاسب – يحاسب|hâsab – yihâsib|hesabı ödemek
+v|كاسر – يكاسر|kâsar – yikâsir|pazarlık etmek
+v|صرف – يصرف|saraf – yisrif|harcamak; para bozdurmak
+v|استأجر – يستأجر|ista'car – yista'cir|kiralamak
+v|تسوّق – يتسوّق|tesavvag – yitsavvag|alışveriş yapmak
+v|طلب – يطلب|tılab – yitlub|sipariş vermek, istemek
+v|جرّب – يجرّب|carrab – yicarrib|denemek
+v|اختار – يختار|ihtâr – yihtâr|seçmek
+v|قرّر – يقرّر|garrar – yigarrir|karar vermek
+v|لبس – يلبس|libis – yilbas|giymek
+v|فسخ – يفسخ|fisah – yifsah|(giysi) çıkarmak
+v|بدّل – يبدّل|baddal – yibaddil|değiştirmek (kıyafet vb.)
+v|غسل – يغسل|ğisal – yiğsil|yıkamak
+v|تسبّح – يتسبّح|tesabbah – yitsabbah|yıkanmak, duş almak
+v|نظّف – ينظّف|nazzaf – yinazzif|temizlemek
+v|مسح – يمسح|misah – yimsah|silmek
+v|رتّب – يرتّب|rattab – yirattib|düzenlemek, toplamak
+v|طبخ – يطبخ|tıbah – yitbuh|yemek pişirmek
+v|قطع – يقطع|gıta' – yigta'|kesmek; (yolu) geçmek
+v|سخّن – يسخّن|sahhan – yisahhin|ısıtmak
+v|صبّ – يصب|sabb – yisibb|dökmek; (çay, kahve) koymak
+v|عبّى – يعبّي|'abba – yi'abbî|doldurmak
+v|ذاق – يذوق|zâg – yizûg|tatmak
+v|جاع – يجوع|câ' – yicû'|acıkmak
+v|عطش – يعطش|'itiş – yi'taş|susamak
+v|شبع – يشبع|şibi' – yişba'|doymak
+v|فطر – يفطر|fitar – yiftir|kahvaltı etmek; iftar etmek
+v|تغدّى – يتغدّى|teğadda – yitğadda|öğle yemeği yemek
+v|تعشّى – يتعشّى|te'aşşa – yit'aşşa|akşam yemeği yemek
+v|تقهوى – يتقهوى|tegahva – yitgahva|kahve içmek
+v|لعب – يلعب|li'ib – yil'ab|oynamak
+v|ضحك – يضحك|dıhik – yidhak|gülmek
+v|ابتسم – يبتسم|ibtisam – yibtisim|gülümsemek
+v|بكى – يبكي|bike – yibkî|ağlamak
+v|مزح – يمزح|mizah – yimzah|şaka yapmak
+v|انتظر – ينتظر|intazar – yintazir|beklemek
+v|دوّر – يدوّر|davvar – yidavvir|aramak (bir şeyi)
+v|لقى – يلقى|liga – yilga|bulmak
+v|ضيّع – يضيّع|dayya' – yidayyi'|kaybetmek (eşya)
+v|ضاع – يضيع|dâ' – yidî'|kaybolmak
+v|اتّصل – يتّصل|ittasal – yittasil|telefon etmek
+v|دقّ – يدق|dagg – yidigg|(kapı) çalmak; (telefonla) aramak
+v|شبّك – يشبّك|şabbak – yişabbik|(internete) bağlamak, bağlanmak
+v|حمّل – يحمّل|hammal – yihammil|(dosya, uygulama) indirmek, yüklemek
+v|شحن – يشحن|şihan – yişhan|şarj etmek
+v|صوّر – يصوّر|savvar – yisavvir|fotoğraf çekmek
+v|حجز – يحجز|hacaz – yihciz|rezervasyon yapmak
+v|ألغى – يلغي|alğa – yilğî|iptal etmek
+v|أجّل – يأجّل|accal – yi'accil|ertelemek
+v|سجّل – يسجّل|saccal – yisaccil|kaydolmak, kaydetmek
+v|بدا – يبدا|beda – yibda|başlamak
+v|خلّص – يخلّص|hallas – yihallis|bitirmek
+v|خلص – يخلص|hilis – yihlas|bitmek
+v|كمّل – يكمّل|kammal – yikammil|devam etmek, tamamlamak
+v|بقي – يبقى|bigi – yibga|kalmak
+v|تأخّر – يتأخّر|te'ahhar – yit'ahhar|gecikmek, geç kalmak
+v|استعجل – يستعجل|ista'cal – yista'cil|acele etmek
+v|لحق – يلحق|lihag – yilhag|yetişmek
+v|فات – يفوت|fât – yifût|kaçırmak; geçip gitmek
+v|مرّ – يمر|marr – yimurr|uğramak, geçmek
+v|عدّى – يعدّي|'adda – yi'addî|(yoldan, karşıya) geçmek
+v|لفّ – يلف|laff – yiliff|(sağa, sola) dönmek; sarmak
+v|دار – يدور|dâr – yidûr|dönmek, dolaşmak
+v|تحرّك – يتحرّك|teharrak – yitharrak|hareket etmek, yola çıkmak
+v|قرّب – يقرّب|garrab – yigarrib|yaklaşmak
+v|دلّ – يدل|dall – yidill|yolu bilmek, yol göstermek
+v|طار – يطير|târ – yitîr|uçmak
+v|طاح – يطيح|tâh – yitîh|düşmek
+v|سبح – يسبح|sibah – yisbah|yüzmek
+v|ارتاح – يرتاح|irtâh – yirtâh|dinlenmek, rahatlamak
+v|تعب – يتعب|ti'ib – yit'ab|yorulmak
+v|سهر – يسهر|sihir – yishar|gece geç saate kadar oturmak
+v|حلم – يحلم|hilim – yihlam|rüya görmek
+v|مرض – يمرض|miriz – yimraz|hastalanmak
+v|وجع – يوجع|vica' – yôca'|ağrımak
+v|تعالج – يتعالج|te'âlac – yit'âlac|tedavi olmak
+v|كشف – يكشف|kişaf – yikşif|muayene etmek
+v|تحسّن – يتحسّن|tehassan – yithassan|iyileşmek
+v|كحّ – يكح|kahh – yikuhh|öksürmek
+v|تنفّس – يتنفّس|tenaffas – yitnaffas|nefes almak
+v|برد – يبرد|birid – yibrad|üşümek, soğumak
+v|تمرّن – يتمرّن|temarran – yitmarran|spor yapmak, antrenman yapmak
+v|خاف – يخاف|hâf – yihâf|korkmak
+v|زعل – يزعل|zi'il – yiz'al|küsmek, kırılmak
+v|فرح – يفرح|firih – yifrah|sevinmek
+v|انبسط – ينبسط|inbisat – yinbisit|mutlu olmak, keyiflenmek
+v|استانس – يستانس|istânas – yistânis|eğlenmek, keyif almak
+v|عصّب – يعصّب|'assab – yi'assib|sinirlenmek
+v|طفش – يطفش|tıfaş – yitfaş|sıkılmak, bunalmak
+v|ملّ – يمل|mall – yimill|bıkmak
+v|تضايق – يتضايق|tedâyag – yitdâyag|rahatsız olmak, canı sıkılmak
+v|استحى – يستحي|istiha – yistihî|utanmak
+v|حسّ – يحس|hass – yihiss|hissetmek
+v|صدّق – يصدّق|saddag – yisaddig|inanmak
+v|كذب – يكذب|kizab – yikzib|yalan söylemek
+v|تأكّد – يتأكّد|te'akkad – yit'akkad|emin olmak
+v|شيّك – يشيّك|şeyyak – yişeyyik|kontrol etmek
+v|انتبه – ينتبه|intibah – yintibih|dikkat etmek
+v|لاحظ – يلاحظ|lâhaz – yilâhiz|fark etmek
+v|اهتمّ – يهتم|ihtamm – yihtamm|ilgilenmek, önemsemek
+v|ركّز – يركّز|rakkaz – yirakkiz|odaklanmak
+v|حاول – يحاول|hâval – yihâvil|uğraşmak, denemek
+v|قدر – يقدر|gidar – yigdar|-ebilmek, gücü yetmek
+v|احتاج – يحتاج|ihtâc – yihtâc|ihtiyacı olmak
+v|صار – يصير|sâr – yisîr|olmak (meydana gelmek)
+v|كان – يكون|kân – yikûn|olmak
+v|نفع – ينفع|nifa' – yinfa'|işe yaramak, olmak (olur mu?)
+v|ضبط – يضبط|dabat – yidbut|ayarlamak; tutmak, olmak
+v|خلّى – يخلّي|halla – yihallî|bırakmak; izin vermek
+v|ترك – يترك|tirak – yitruk|bırakmak, terk etmek
+v|بطّل – يبطّل|battal – yibattil|(bir alışkanlığı) bırakmak
+v|سمح – يسمح|simah – yismah|izin vermek
+v|منع – يمنع|mina' – yimna'|yasaklamak, engellemek
+v|استأذن – يستأذن|ista'zan – yista'zin|izin istemek
+v|وافق – يوافق|vâfag – yivâfig|kabul etmek, onaylamak
+v|رفض – يرفض|rifad – yirfud|reddetmek
+v|اتّفق – يتّفق|ittifag – yittifig|anlaşmak
+v|ناقش – يناقش|nâgaş – yinâgiş|tartışmak, görüşmek
+v|شاور – يشاور|şâvar – yişâvir|danışmak, fikir sormak
+v|خبّر – يخبّر|habbar – yihabbir|haber vermek
+v|نبّه – ينبّه|nabbah – yinabbih|uyarmak
+v|وعد – يوعد|va'ad – yô'id|söz vermek
+v|زار – يزور|zâr – yizûr|ziyaret etmek
+v|عزم – يعزم|'izam – yi'zim|davet etmek; ısmarlamak
+v|ضيّف – يضيّف|dayyaf – yidayyif|ağırlamak, ikram etmek
+v|استقبل – يستقبل|istagbal – yistagbil|karşılamak
+v|رحّب – يرحّب|rahhab – yirahhib|hoş geldin demek
+v|تفضّل – يتفضّل|tefaddal – yitfaddal|buyurmak
+v|شرّف – يشرّف|şarraf – yişarrif|şeref vermek (misafir için)
+v|سلّم – يسلّم|sallam – yisallim|selam vermek; teslim etmek
+v|ودّع – يودّع|vadda' – yivaddi'|vedalaşmak, uğurlamak
+v|شكر – يشكر|şikar – yişkur|teşekkür etmek
+v|اعتذر – يعتذر|i'tazar – yi'tazir|özür dilemek
+v|سامح – يسامح|sâmah – yisâmih|affetmek
+v|بارك – يبارك|bârak – yibârik|tebrik etmek
+v|عايد – يعايد|'âyad – yi'âyid|bayramlaşmak
+v|تعرّف – يتعرّف|te'arraf – yit'arraf|tanışmak
+v|قابل – يقابل|gâbal – yigâbil|buluşmak, karşılaşmak
+v|اجتمع – يجتمع|ictima' – yictimi'|toplanmak, bir araya gelmek
+v|حضر – يحضر|hidar – yihdar|katılmak, hazır bulunmak
+v|غاب – يغيب|ğâb – yiğîb|gelmemek, devamsızlık yapmak
+v|شارك – يشارك|şârak – yişârik|katılmak; paylaşmak
+v|جمع – يجمع|cima' – yicma'|toplamak, biriktirmek
+v|وزّع – يوزّع|vazza' – yivazzi'|dağıtmak
+v|قسم – يقسم|gisam – yigsim|bölmek, paylaştırmak
+v|حضن – يحضن|hidan – yihdin|sarılmak
+v|باس – يبوس|bâs – yibûs|öpmek
+v|مسك – يمسك|misak – yimsik|tutmak, yakalamak
+v|لمس – يلمس|limas – yilmis|dokunmak
+v|شمّ – يشم|şamm – yişimm|koklamak
+v|أشّر – يأشّر|aşşar – yi'aşşir|işaret etmek
+v|رمى – يرمي|rima – yirmî|atmak, fırlatmak
+v|كبّ – يكب|kabb – yikibb|(çöpe) atmak; dökmek
+v|سحب – يسحب|sihab – yishab|çekmek
+v|ضغط – يضغط|dağat – yidğat|(düğmeye) basmak
+v|رفع – يرفع|rifa' – yirfa'|kaldırmak, yükseltmek
+v|ربط – يربط|rıbat – yirbut|bağlamak
+v|فكّ – يفك|fakk – yifikk|çözmek, açmak
+v|كسر – يكسر|kisar – yiksir|kırmak
+v|انكسر – ينكسر|inkisar – yinkisir|kırılmak
+v|خرّب – يخرّب|harrab – yiharrib|bozmak
+v|خرب – يخرب|hirib – yihrab|bozulmak
+v|صلّح – يصلّح|sallah – yisallih|tamir etmek
+v|عدّل – يعدّل|'addal – yi'addil|düzeltmek
+v|غيّر – يغيّر|ğayyar – yiğayyir|değiştirmek
+v|تغيّر – يتغيّر|teğayyar – yitğayyar|değişmek
+v|زاد – يزيد|zâd – yizîd|artmak, artırmak
+v|نقص – ينقص|nigas – yingus|azalmak, eksilmek
+v|قلّل – يقلّل|gallal – yigallil|azaltmak
+v|خفّف – يخفّف|haffaf – yihaffif|hafifletmek, kısmak
+v|جهّز – يجهّز|cahhaz – yicahhiz|hazırlamak
+v|تجهّز – يتجهّز|tecahhaz – yitcahhaz|hazırlanmak
+v|بنى – يبني|bina – yibnî|inşa etmek, yapmak
+v|سوّى – يسوّي|savva – yisavvî|yapmak
+v|رسم – يرسم|risam – yirsim|resim çizmek
+v|لوّن – يلوّن|lavvan – yilavvin|boyamak (renklendirmek)
+v|خيّط – يخيّط|hayyat – yihayyit|dikiş dikmek
+v|غنّى – يغنّي|ğanna – yiğannî|şarkı söylemek
+v|رقص – يرقص|rigas – yirgus|dans etmek
+v|شجّع – يشجّع|şacca' – yişacci'|desteklemek; (takım) tutmak
+v|غلب – يغلب|ğilab – yiğlib|yenmek
+v|فاز – يفوز|fâz – yifûz|kazanmak (yarış, maç)
+v|خسر – يخسر|hisir – yihsar|kaybetmek (maç, para)
+v|استاهل – يستاهل|istâhal – yistâhil|hak etmek
+v|سكن – يسكن|sikin – yiskun|oturmak, ikamet etmek
+v|عاش – يعيش|'âş – yi'îş|yaşamak
+v|انتقل – ينتقل|intigal – yintigil|taşınmak
+v|نقل – ينقل|nigal – yingil|taşımak, nakletmek
+v|تزوّج – يتزوّج|tezavvac – yitzavvac|evlenmek
+v|ربّى – يربّي|rabba – yirabbî|büyütmek, yetiştirmek
+v|كبر – يكبر|kibir – yikbar|büyümek
+v|زرع – يزرع|ziraa' – yizra'|(bitki) ekmek, dikmek
+v|سقى – يسقي|siga – yisgî|sulamak
+v|صلّى – يصلّي|salla – yisallî|namaz kılmak
+v|صام – يصوم|sâm – yisûm|oruç tutmak
+v|سرق – يسرق|sirag – yisrig|çalmak (hırsızlık)
+v|ضرب – يضرب|dırab – yidrib|vurmak
+v|تهاوش – يتهاوش|tehâvaş – yithâvaş|kavga etmek
+v|عدّ – يعد|'add – yi'idd|saymak
+v|حسب – يحسب|hisab – yihsib|hesaplamak
+v|وزن – يوزن|vizan – yôzin|tartmak
+v|صحّى – يصحّي|sahha – yisahhî|uyandırmak
+v|نطّ – ينط|natt – yinutt|zıplamak
+v|دخّل – يدخّل|dahhal – yidahhil|içeri sokmak, içeri almak
+v|ركّب – يركّب|rakkab – yirakkib|takmak, kurmak
+v|صاح – يصيح|sâh – yisîh|bağırmak; ağlamak
+v|توقّع – يتوقّع|tevagga' – yitvagga'|tahmin etmek, sanmak
+v|عاد – يعيد|'âd – yi'îd|tekrar etmek, yeniden söylemek
+v|اختبر – يختبر|ihtibar – yihtibir|sınava girmek
+v|رسب – يرسب|risab – yirsub|sınavda kalmak
+v|تخرّج – يتخرّج|teharrac – yitharrac|mezun olmak
+v|توظّف – يتوظّف|tevazzaf – yitvazzaf|işe girmek
+v|خدم – يخدم|hidam – yihdim|hizmet etmek
+v|قفل – يقفل|gifal – yigfil|kilitlemek, kapatmak
+v|ولّع – يولّع|valla' – yivalli'|yakmak (ateş), açmak (ışık)
+v|تمنّى – يتمنّى|temenna – yitmenna|dilemek, çok istemek
+v|دزّ – يدز|dazz – yidizz|itmek; göndermek
+v|كلّف – يكلّف|kallaf – yikallif|mal olmak, tutmak (fiyat)
+v|وفّر – يوفّر|vaffar – yivaffir|biriktirmek, tasarruf etmek
+v|استلف – يستلف|istilaf – yistilif|borç almak
+v|سلّف – يسلّف|sallaf – yisallif|borç vermek
+v|وصّى – يوصّي|vassa – yivassî|sipariş vermek; tembihlemek
+v|قاس – يقيس|gâs – yigîs|ölçmek; (giysi) denemek
+v|ناسب – يناسب|nâsab – yinâsib|uymak, yakışmak
+v|كشخ – يكشخ|kişah – yikşah|şık giyinmek
+v|مشّط – يمشّط|maşşat – yimaşşit|(saç) taramak
+v|حلق – يحلق|hilag – yihlig|tıraş olmak
+v|فرّش – يفرّش|farraş – yifarriş|(diş) fırçalamak
+v|نشّف – ينشّف|naşşaf – yinaşşif|kurulamak, kurutmak
+v|كنس – يكنس|kinas – yiknis|süpürmek
+v|كوى – يكوي|kava – yikvî|ütülemek
+v|نشر – ينشر|nişar – yinşur|(çamaşır) asmak, yaymak
+v|طوى – يطوي|tıva – yitvî|katlamak
+v|علّق – يعلّق|'allag – yi'allig|asmak
+v|غطّى – يغطّي|ğatta – yiğattî|örtmek, kapatmak
+v|خبّى – يخبّي|habba – yihabbî|saklamak, gizlemek
+v|قلى – يقلي|gala – yiglî|kızartmak
+v|شوى – يشوي|şava – yişvî|ızgara yapmak
+v|سلق – يسلق|silag – yislig|haşlamak
+v|غلى – يغلي|ğala – yiğlî|kaynamak, kaynatmak
+v|قصّ – يقص|gass – yiguss|(makasla) kesmek
+v|قشّر – يقشّر|gaşşar – yigaşşir|(kabuk) soymak
+v|خلط – يخلط|hılat – yihlit|karıştırmak
+v|حرّك – يحرّك|harrak – yiharrik|karıştırmak, hareket ettirmek
+v|برّد – يبرّد|barrad – yibarrid|soğutmak
+v|فضّى – يفضّي|fadda – yifaddî|boşaltmak
+v|بلع – يبلع|bila' – yibla'|yutmak
+v|عضّ – يعض|'add – yi'add|ısırmak
+v|تريّق – يتريّق|terayyag – yitrayyag|kahvaltı etmek
+v|دخّن – يدخّن|dahhan – yidahhin|sigara içmek
+v|اختفى – يختفي|ihtafa – yihtifî|gözden kaybolmak
+v|ظهر – يظهر|zihar – yizhar|görünmek, ortaya çıkmak
+v|طبع – يطبع|tıba' – yitba'|yazıcıdan çıkarmak
+v|نسخ – ينسخ|nisah – yinsah|kopyalamak
+v|وقّع – يوقّع|vagga' – yivaggi'|imzalamak
+v|استمرّ – يستمرّ|istimarr – yistimirr|sürmek, devam etmek
+v|سبق – يسبق|sibag – yisbig|önüne geçmek, önce gelmek
+v|تابع – يتابع|tâba' – yitâbi'|takip etmek
+v|طلّ – يطل|tall – yitill|göz atmak, uğramak
+v|بعّد – يبعّد|ba''ad – yiba''id|uzaklaşmak
+v|وصف – يوصف|vasaf – yôsif|tarif etmek
+v|عطس – يعطس|'itas – yi'tis|hapşırmak
+v|استفرغ – يستفرغ|istafrağ – yistafriğ|kusmak
+v|انجرح – ينجرح|incirah – yincirih|yaralanmak
+v|احترق – يحترق|ihtarag – yihtarig|yanmak
+v|عرق – يعرق|'irig – yi'rag|terlemek
+v|دفى – يدفى|difî – yidfa|ısınmak
+v|غار – يغار|ğâr – yiğâr|kıskanmak
+v|شكّ – يشك|şakk – yişikk|şüphelenmek
+v|هزّ – يهز|hazz – yihizz|sallamak
+v|ذاكر – يذاكر|zâkar – yizâkir|ders çalışmak
+v|حلّ – يحل|hall – yihill|(soru, sorun) çözmek
+v|غشّ – يغش|ğaşş – yiğişş|kopya çekmek, hile yapmak
+v|صحّح – يصحّح|sahhah – yisahhih|(hatayı) düzeltmek
+v|نطق – ينطق|nitag – yintig|telaffuz etmek
+v|تهجّى – يتهجّى|tehecca – yithecca|hecelemek
+v|وضّح – يوضّح|vaddah – yivaddih|açıklamak, netleştirmek
+v|قصد – يقصد|gisad – yigsid|kastetmek
+v|اقترح – يقترح|igtarah – yigtirih|önermek
+v|نصح – ينصح|nisah – yinsah|tavsiye etmek, öğüt vermek
+v|أكّد – يأكّد|akkad – yi'akkid|teyit etmek
+v|سمّى – يسمّي|samma – yisammî|ad koymak
+v|قارن – يقارن|gâran – yigârin|karşılaştırmak
+v|غلط – يغلط|ğilit – yiğlat|hata yapmak
+v|نعس – ينعس|ni'is – yin'as|uykusu gelmek
+v|غفى – يغفى|ğifa – yiğfa|uyuklamak, kestirmek
+v|شخر – يشخر|şihar – yişhar|horlamak
+v|انسدح – ينسدح|insidah – yinsidih|uzanmak
+v|تكّى – يتكّي|takka – yitakkî|yaslanmak
+v|التفت – يلتفت|iltifat – yiltifit|dönüp bakmak
+v|غمّض – يغمّض|ğammad – yiğammid|gözünü kapatmak
+v|بكّر – يبكّر|bakkar – yibakkir|erken gelmek, erkenden gitmek
+v|لبّس – يلبّس|labbas – yilabbis|giydirmek
+v|أكّل – يأكّل|akkal – yi'akkil|yedirmek
+v|زيّن – يزيّن|zayyan – yizayyin|süslemek
+v|صبغ – يصبغ|sibağ – yisbuğ|boyamak (saç, duvar)
+v|لمّع – يلمّع|lamma' – yilammi'|parlatmak
+v|شطف – يشطف|şitaf – yiştuf|durulamak
+v|فرم – يفرم|firam – yifrum|kıymak, doğramak
+v|عجن – يعجن|'ican – yi'cin|hamur yoğurmak
+v|خبز – يخبز|hibaz – yihbiz|ekmek pişirmek
+v|ملّح – يملّح|mallah – yimallih|tuzlamak
+v|نفخ – ينفخ|nifah – yinfah|üflemek, şişirmek
+v|بلّ – يبل|ball – yibill|ıslatmak
+v|ابتلّ – يبتل|ibtall – yibtall|ıslanmak
+v|نشف – ينشف|nişif – yinşaf|kurumak
+v|ذاب – يذوب|zâb – yizûb|erimek
+v|جمّد – يجمّد|cammad – yicammid|dondurmak
+v|انطفى – ينطفي|intifa – yintifî|sönmek, (elektrik) gitmek
+v|انقطع – ينقطع|ingita' – yingiti'|kesilmek (elektrik, internet)
+v|تعطّل – يتعطّل|te'attal – yit'attal|arızalanmak
+v|هنّق – يهنّق|hannag – yihannig|(cihaz) donmak, takılmak
+v|ثبّت – يثبّت|sabbat – yisabbit|(uygulama) yüklemek; sabitlemek
+v|حذف – يحذف|hizaf – yihzif|(dosya, mesaj) silmek
+v|أضاف – يضيف|adâf – yidîf|eklemek
+v|بلّك – يبلّك|ballak – yiballik|(sosyal medyada) engellemek
+v|اشترك – يشترك|iştarak – yiştirik|abone olmak, üye olmak
+v|راسل – يراسل|râsal – yirâsil|mesajlaşmak, yazışmak
+v|تواصل – يتواصل|tevâsal – yitvâsal|iletişim kurmak
+v|حوّل – يحوّل|havval – yihavvil|(para) havale etmek; değiştirmek
+v|قسّط – يقسّط|gassat – yigassit|taksitle ödemek
+v|ربح – يربح|ribih – yirbah|kâr etmek, kazanmak
+v|خصم – يخصم|hisam – yihsim|indirim yapmak, (paradan) kesmek
+v|ضمن – يضمن|dimin – yidman|garanti etmek
+v|اشتكى – يشتكي|iştika – yiştikî|şikâyet etmek
+v|جدّد – يجدّد|caddad – yicaddid|yenilemek (ikamet, pasaport)
+v|استخرج – يستخرج|istahrac – yistahric|(belge) çıkartmak
+v|ختم – يختم|hitam – yihtim|mühürlemek; bitirmek
+v|تقدّم – يتقدّم|tegaddam – yitgaddam|başvurmak; ilerlemek
+v|قدّم – يقدّم|gaddam – yigaddim|sunmak, ikram etmek
+v|ترقّى – يترقّى|teragga – yitragga|terfi etmek
+v|استقال – يستقيل|istigâl – yistigîl|istifa etmek
+v|تقاعد – يتقاعد|tegâ'ad – yitgâ'ad|emekli olmak
+v|وظّف – يوظّف|vazzaf – yivazzif|işe almak
+v|درّب – يدرّب|darrab – yidarrib|eğitmek, çalıştırmak
+v|تدرّب – يتدرّب|tedarrab – yitdarrab|staj yapmak, eğitim almak
+v|اجتهد – يجتهد|ictahad – yictihid|gayret etmek, çok çalışmak
+v|كسل – يكسل|kisil – yiksal|tembellik etmek
+v|نظّم – ينظّم|nazzam – yinazzim|düzenlemek, organize etmek
+v|خطّط – يخطّط|hattat – yihattit|plan yapmak
+v|انشغل – ينشغل|inşiğal – yinşiğil|meşgul olmak
+v|تسلّى – يتسلّى|tesalla – yitsalla|vakit geçirmek, eğlenmek
+v|كشّت – يكشّت|kaşşat – yikaşşit|çöle, doğaya pikniğe çıkmak
+v|خيّم – يخيّم|hayyam – yihayyim|kamp yapmak
+v|صاد – يصيد|sâd – yisîd|avlanmak, balık tutmak
+v|شات – يشوت|şât – yişût|şut atmak
+v|تعادل – يتعادل|te'âdal – yit'âdal|berabere kalmak
+v|صفّق – يصفّق|saffag – yisaffig|alkışlamak
+v|صفّر – يصفّر|saffar – yisaffir|ıslık çalmak
+v|عزف – يعزف|'izaf – yi'zif|(çalgı) çalmak
+v|تصوّر – يتصوّر|tesavvar – yitsavvar|fotoğraf çektirmek; hayal etmek
+v|قلّد – يقلّد|gallad – yigallid|taklit etmek
+v|سرّع – يسرّع|sarra' – yisarri'|hızlanmak, hız yapmak
+v|هدّى – يهدّي|hadda – yihaddî|yavaşlamak; sakinleştirmek
+v|صدم – يصدم|sidam – yisdim|(araba) çarpmak
+v|صفّ – يصف|saff – yisiff|park etmek; sıraya girmek
+v|حصّل – يحصّل|hassal – yihassil|bulmak, elde etmek
+v|نوّر – ينوّر|navvar – yinavvir|aydınlatmak; (gelişinle) şereflendirmek
+v|نزف – ينزف|nizaf – yinzif|kanamak
+v|حكّ – يحك|hakk – yihikk|kaşımak
+v|سمن – يسمن|simin – yisman|kilo almak
+v|ضعف – يضعف|di'if – yid'af|kilo vermek, zayıflamak
+v|تطعّم – يتطعّم|teta''am – yitta''am|aşı olmak
+v|حلّل – يحلّل|hallal – yihallil|tahlil yaptırmak
+v|خطب – يخطب|hitab – yihtib|kız istemek, nişanlanmak
+v|طلّق – يطلّق|tallag – yitallig|boşanmak
+v|دلّع – يدلّع|dalla' – yidalli'|şımartmak
+v|زعّل – يزعّل|za''al – yiza''il|üzmek, kırmak
+v|فرّح – يفرّح|farrah – yifarrih|sevindirmek
+v|ضحّك – يضحّك|dahhak – yidahhik|güldürmek
+v|خوّف – يخوّف|havvaf – yihavvif|korkutmak
+v|أزعج – يزعج|az'ac – yiz'ic|rahatsız etmek
+v|قلق – يقلق|gilig – yiglag|endişelenmek
+v|حزن – يحزن|hizin – yihzan|üzülmek
+v|ندم – يندم|nidim – yindam|pişman olmak
+v|استغرب – يستغرب|istağrab – yistağrib|şaşırmak, garipsemek
+v|تحمّس – يتحمّس|tehammas – yithammas|heyecanlanmak
+v|تعوّد – يتعوّد|te'avvad – yit'avvad|alışmak
+v|تطمّن – يتطمّن|tetamman – yittamman|içi rahat etmek
+v|طمّن – يطمّن|tamman – yitammin|haber verip rahatlatmak
+v|احترم – يحترم|ihtaram – yihtarim|saygı duymak
+v|صبر – يصبر|sibar – yisbir|sabretmek
+v|حلف – يحلف|hilaf – yihlif|yemin etmek
+v|وثق – يثق|visig – yisig|güvenmek
+v|اتّكل – يتّكل|ittikal – yittikil|güvenmek, dayanmak (Allah'a)
+v|تحمّل – يتحمّل|tehammal – yithammal|katlanmak, dayanmak
+v|مدح – يمدح|midah – yimdah|övmek
+v|انتقد – ينتقد|intigad – yintigid|eleştirmek
+v|هرب – يهرب|hirab – yihrub|kaçmak
+v|اختبى – يختبي|ihtaba – yihtibî|saklanmak
+v|حمى – يحمي|hima – yihmî|korumak
+v|دافع – يدافع|dâfa' – yidâfi'|savunmak
+v|لقط – يلقط|ligat – yilgut|yakalamak, kapmak
+v|شدّ – يشد|şadd – yişidd|çekmek, sıkmak
+v|سدّ – يسد|sadd – yisidd|tıkamak, kapatmak
+v|كفى – يكفي|kafa – yikfî|yetmek
+v|بقّى – يبقّي|bagga – yibaggî|bırakmak, ayırmak (kalsın diye)
+v|فرّق – يفرّق|farrag – yifarrig|ayırmak, dağıtmak
+v|حصل – يحصل|hisal – yihsal|olmak, meydana gelmek
+v|بان – يبين|bân – yibîn|görünmek, belli olmak
+v|انتهى – ينتهي|intiha – yintihî|sona ermek
+v|شبه – يشبه|şibah – yişbah|benzemek
+v|سوى – يسوى|seva – yisva|değmek (mâ yisva = değmez)
+v|استفاد – يستفيد|istafâd – yistafîd|faydalanmak
+v|ضرّ – يضر|darr – yidurr|zarar vermek
+v|اختلف – يختلف|ihtalaf – yihtilif|farklı olmak; anlaşamamak
+v|فتّش – يفتّش|fattaş – yifattiş|arama yapmak, üstünü aramak
+v|نقّى – ينقّي|nagga – yinaggî|seçmek, ayıklamak
+v|وسّع – يوسّع|vassa' – yivassi'|genişletmek; yer açmak
+v|توضّا – يتوضّا|tevadda – yitvadda|abdest almak
+v|تسحّر – يتسحّر|tesahhar – yitsahhar|sahur yapmak
+v|دعا – يدعي|da'a – yid'î|dua etmek
+v|اعتمر – يعتمر|i'tamar – yi'tamir|umre yapmak
+v|حجّ – يحج|hacc – yihicc|hacca gitmek
+v|تحلّى – يتحلّى|tehalla – yithalla|(yemekten sonra) tatlı yemek
+v|ذبح – يذبح|zibah – yizbah|(hayvan) kesmek
+v|ضحّى – يضحّي|dahha – yidahhî|kurban kesmek; fedakârlık yapmak
+v|عيّد – يعيّد|'ayyad – yi'ayyid|bayramı geçirmek
+v|هنّى – يهنّي|hanna – yihannî|kutlamak, tebrik etmek
+v|عزّى – يعزّي|'azza – yi'azzî|taziyede bulunmak
+v|تبرّع – يتبرّع|tebarra' – yitbarra'|bağış yapmak
+v|تصدّق – يتصدّق|tesaddag – yitsaddag|sadaka vermek
+v|أجّر – يأجّر|accar – yi'accir|kiraya vermek
+v|تاجر – يتاجر|tâcar – yitâcir|ticaret yapmak
+i|السلام عليكم|es-selâmu 'aleykum|selam (selâmün aleyküm)
+i|وعليكم السلام|ve 'aleykum es-selâm|aleykümselam
+i|مرحبا|merhaba|merhaba
+i|هلا|hala|selam (samimi)
+i|حيّاك الله|hayyâk allah|hoş geldin, buyur
+i|صباح الخير|sabâh el-hayr|günaydın
+i|مساء الخير|mesâ el-hayr|iyi akşamlar
+i|تصبح على خير|tisbah 'ala hayr|iyi geceler
+i|كيف حالك|keyf hâlak|nasılsın
+i|شلونك|şlônak|nasılsın (Suudi)
+i|وش الأخبار|veş el-ahbâr|ne haber
+i|الحمد لله|el-hamdu lillâh|iyiyim, Allah'a şükür
+i|تمام|tamâm|tamam
+i|إن شاء الله|in şâ allâh|inşallah
+i|ما شاء الله|mâ şâ allâh|maşallah
+i|يعطيك العافية|yi'tîk el-'âfye|kolay gelsin
+i|الله يعافيك|allah yi'âfîk|sağ ol (kolay gelsin'e cevap)
+i|شكرا|şukran|teşekkürler
+i|مشكور|maşkûr|sağ ol, teşekkürler
+i|عفوا|'afvan|pardon; rica ederim
+i|تسلم|tislam|sağ ol, eline sağlık
+i|لو سمحت|lô samaht|lütfen, bakar mısın
+i|آسف|âsif|özür dilerim
+i|معليش|ma'leyş|kusura bakma; önemli değil
+i|مع السلامة|ma'a es-selâme|güle güle, hoşça kal
+i|يلّا|yalla|hadi
+i|خلاص|halâs|tamam, yeter, bitti
+i|إيه|îh|evet
+i|لا|lâ|hayır
+i|والله|vallah|vallahi, gerçekten
+i|يمكن|yimkin|belki
+i|عادي|'âdî|normal, sorun yok
+i|ما أدري|mâ adrî|bilmiyorum
+i|ما فهمت|mâ fihimt|anlamadım
+i|أبشر|abşir|hemen, emredersin
+i|تفضّل|tefaddal|buyur, buyrun
+i|بالعافية|bil-'âfye|afiyet olsun
+i|مبروك|mabrûk|tebrikler, hayırlı olsun
+i|سلامتك|salâmtak|geçmiş olsun
+i|وش رايك|veş râyak|ne dersin, fikrin ne
+i|صباح النور|sabâh en-nûr|günaydın (cevap)
+i|مساء النور|mesâ en-nûr|iyi akşamlar (cevap)
+i|وش فيك|veş fîk|neyin var
+i|طيب|tayyib|peki, tamam
+i|الله يسلمك|allah yisallimak|sen de sağ ol (cevap)
+i|ما عليه|mâ 'aleyh|zararı yok, önemli değil
+i|ولا يهمّك|velâ yihimmak|dert etme
+i|صدق؟|sıdg?|gerçekten mi?
+i|أكيد|akîd|kesinlikle, tabii
+i|مو مشكلة|mû muşkila|sorun değil
+i|شوي شوي|şvey şvey|yavaş yavaş
+i|على راسي|'ala râsî|başım üstüne
+i|على كيفك|'ala keyfak|nasıl istersen
+i|ما يصير|mâ yisîr|olmaz
+i|يصير|yisîr|olur
+i|يا ليت|yâ leyt|keşke
+i|ودّي|veddî|çok isterim, keşke
+i|الله يبارك فيك|allah yibârik fîk|teşekkürler (tebriğe cevap)
+i|عيد مبارك|'îd mubârak|bayramın mübarek olsun
+i|رمضان كريم|ramadân karîm|hayırlı Ramazanlar
+i|الله يجزاك خير|allah yiczâk hayr|Allah razı olsun
+i|الله يخلّيك|allah yihallîk|Allah seni bağışlasın (rica ederken)
+i|ما قصّرت|mâ gassart|eline sağlık, çok sağ ol
+i|كفو|kafû|aferin, helal olsun
+i|سمّ|samm|buyur, efendim (çağrılınca)
+i|لبّيه|labbeyh|efendim, buyur (sıcak)
+i|طال عمرك|tâl 'umrak|efendim (saygılı hitap)
+i|الحمد لله على السلامة|el-hamdu lillâh 'as-salâme|hoş geldin, geçmiş olsun (yoldan/hastalıktan dönene)
+i|عظّم الله أجركم|'azzam allah acrakum|başınız sağ olsun
+i|وش السالفة|veş es-sâlfe|ne oldu, mesele ne
+i|الله أعلم|allâhu a'lam|Allah bilir
+i|سبحان الله|subhânallah|sübhanallah
+i|بسم الله|bismillâh|bismillah
+i|استغفر الله|astağfirullah|estağfurullah
+i|تعال|ta'âl|gel
+i|شوف|şûf|bak
+i|اصبر|isbir|bekle, sabret
+s|وش|veş|ne
+s|إيش|eyş|ne
+s|مين|mîn|kim
+s|وين|veyn|nerede
+s|من وين|min veyn|nereden
+s|لوين|li-veyn|nereye
+s|متى|meta|ne zaman
+s|ليش|leyş|neden
+s|كيف|keyf|nasıl
+s|كم|kam|kaç, ne kadar
+s|بكم|bikam|kaça, kaç para
+s|أيّ|ayy|hangi
+s|ليه|leyh|neden (Hicaz)
+s|شلون|şlôn|nasıl (Suudi)
+s|كم الساعة|kam es-sâ'a|saat kaç
+s|من متى|min meta|ne zamandan beri
+s|إلى متى|ila meta|ne zamana kadar
+s|وش اسمك|veş ismak|adın ne
+s|وش تبغى|veş tibğa|ne istiyorsun
+z|اليوم|el-yôm|bugün
+z|أمس|ems|dün
+z|بكرة|bukra|yarın
+z|الحين|el-hîn|şimdi
+z|بعدين|ba'deyn|sonra, daha sonra
+z|قبل|gabl|önce
+z|الصبح|es-subh|sabah
+z|الليل|el-leyl|gece
+z|ساعة|sâ'a|saat
+z|يوم|yôm|gün
+z|أسبوع|usbû'|hafta
+z|شهر|şahr|ay
+z|سنة|sana|yıl
+z|وقت|vagt|vakit, zaman
+z|إجازة|icâza|tatil, izin
+z|السبت|es-sabt|cumartesi
+z|الأحد|el-ehad|pazar
+z|الاثنين|el-isneyn|pazartesi
+z|الثلاثاء|es-sulâsâ|salı
+z|الأربعاء|el-arba'a|çarşamba
+z|الخميس|el-hamîs|perşembe
+z|الجمعة|el-cum'a|cuma
+z|توّه|tavvah|az önce, daha yeni
+z|للحين|lil-hîn|hâlâ, henüz
+z|دايم|dâyim|her zaman
+z|أحيانا|ahyânen|bazen
+z|أبد|abad|asla, hiç
+z|بدري|badrî|erken
+z|متأخّر|mit'ahhir|geç
+z|بسرعة|bisur'a|çabuk, hızlıca
+z|الظهر|ez-zuhr|öğle
+z|العصر|el-'asr|ikindi
+z|المغرب|el-mağrib|akşam (gün batımı)
+z|العشا|el-'işa|yatsı vakti, akşam
+z|بعد بكرة|ba'd bukra|öbür gün
+z|قبل شوي|gabl şvey|az önce
+z|بعد شوي|ba'd şvey|birazdan
+z|كل يوم|kull yôm|her gün
+z|هالأيام|hal-eyyâm|bu günlerde
+z|من زمان|min zamân|uzun zamandır
+z|الصيف|es-seyf|yaz
+z|الشتا|eş-şita|kış
+z|الربيع|er-rabî'|ilkbahar
+z|الخريف|el-harîf|sonbahar
+y|هنا|hinâ|burada, buraya
+y|هناك|hinâk|orada, oraya
+y|يمين|yimîn|sağ
+y|يسار|yisâr|sol
+y|قدّام|giddâm|ön, önünde
+y|ورا|verâ|arka, arkasında
+y|فوق|fôg|yukarı, üstünde
+y|تحت|taht|aşağı, altında
+y|داخل|dâhil|içeride
+y|برّا|barra|dışarıda
+y|قريب|garîb|yakın; yakında
+y|بعيد|ba'îd|uzak
+y|سيدا|sîda|dümdüz (yol tarifinde)
+y|إشارة|işâra|trafik ışığı; işaret
+y|بين|beyn|arasında
+y|عند|'ind|yanında, -de (birinin yanında)
+y|جنب|cenb|yanında
+y|يمّ|yamm|tarafında, yanına
+y|حول|hôl|çevresinde
+y|وسط|vasat|orta, ortasında
+y|آخر|âhir|son, sonunda
+y|دوّار|davvâr|göbek, döner kavşak
+e|بيت|beyt|ev
+e|غرفة|ğurfa|oda
+e|مطبخ|matbah|mutfak
+e|حمّام|hammâm|banyo, tuvalet
+e|باب|bâb|kapı
+e|شبّاك|şubbâk|pencere
+e|سرير|serîr|yatak
+e|كرسي|kursî|sandalye
+e|طاولة|tâvla|masa
+e|مكيّف|mukayyif|klima
+e|مفتاح|muftâh|anahtar
+e|جوّال|cavvâl|cep telefonu
+e|شاحن|şâhin|şarj aleti
+e|نت|net|internet
+e|صحن|sahn|tabak
+e|كوب|kûb|bardak, kupa
+e|شقّة|şagga|daire
+e|مجلس|maclis|misafir odası
+e|مصعد|mis'ad|asansör
+e|مخدّة|mihadda|yastık
+e|ثلّاجة|sallâce|buzdolabı
+e|غسّالة|ğassâla|çamaşır makinesi
+e|فرن|furn|fırın
+e|كهربا|kahraba|elektrik
+e|نور|nûr|ışık
+e|تلفزيون|tilifizyôn|televizyon
+e|لابتوب|labtop|dizüstü bilgisayar
+e|فوطة|fûta|havlu
+e|صابون|sâbûn|sabun
+e|زبالة|zibâla|çöp
+e|ملعقة|mal'aga|kaşık
+e|شوكة|şôka|çatal
+e|سكّين|sikkîn|bıçak
+e|فنجال|fincâl|(kahve) fincanı
+e|جار|câr|komşu
+e|قلم|galam|kalem
+e|ورقة|varaga|kâğıt
+e|كتاب|kitâb|kitap
+m|أكل|akl|yemek
+m|موية|mûye|su
+m|قهوة|gahve|(Arap) kahvesi
+m|شاهي|şâhî|çay
+m|حليب|halîb|süt
+m|عصير|'asîr|meyve suyu
+m|خبز|hubz|ekmek
+m|رزّ|ruzz|pirinç, pilav
+m|لحم|lahm|et
+m|دجاج|dicâc|tavuk
+m|بيض|beyd|yumurta
+m|تمر|tamr|hurma
+m|سكّر|sukkar|şeker
+m|ملح|milh|tuz
+m|فواكه|favâkih|meyve
+m|كبسة|kabsa|kebse (Suudi etli pilavı)
+m|فطور|futûr|kahvaltı
+m|غدا|ğada|öğle yemeği
+m|عشا|'aşa|akşam yemeği
+m|فاتورة|fâtûra|hesap, fatura
+m|لذيذ|lezîz|lezzetli
+m|حارّ|hârr|acı; sıcak
+m|سمك|samak|balık
+m|جبن|cibn|peynir
+m|زيت|zeyt|yağ
+m|خضار|hudâr|sebze
+m|طماطم|tamâtim|domates
+m|بصل|basal|soğan
+m|بطاطس|batâtis|patates
+m|خيار|hiyâr|salatalık
+m|ليمون|leymûn|limon
+m|تفّاح|tiffâh|elma
+m|موز|môz|muz
+m|برتقال|burtugâl|portakal
+m|زبادي|zabâdî|yoğurt
+m|لبن|laban|ayran
+m|عسل|'asal|bal
+m|سلطة|salata|salata
+m|شوربة|şôrba|çorba
+m|معكرونة|ma'karôna|makarna
+m|مندي|mandî|mendi (tandırda etli pilav)
+m|شاورما|şâvurma|döner (şavurma)
+m|حلا|hala|tatlı (yemek)
+m|شوكولاتة|şokolâta|çikolata
+m|آيسكريم|âys kirîm|dondurma
+m|سفري|safarî|paket (götürmek için)
+m|جوعان|cû'ân|aç
+m|عطشان|'atşân|susamış
+m|شبعان|şab'ân|tok
+a|فلوس|fulûs|para
+a|ريال|riyâl|riyal
+a|سعر|si'r|fiyat
+a|غالي|ğâlî|pahalı
+a|رخيص|rahîs|ucuz
+a|خصم|hasm|indirim
+a|كاش|kâş|nakit
+a|بطاقة|bitâga|kart
+a|سوق|sûg|çarşı, pazar
+a|بقالة|bagâla|bakkal, market
+a|صيدلية|saydaliyye|eczane
+a|هدوم|hudûm|kıyafetler
+a|عرض|'ard|kampanya, teklif
+a|إيصال|îsâl|fiş, makbuz
+a|باقي|bâgî|para üstü
+a|كيس|kîs|poşet
+a|مول|môl|alışveriş merkezi
+a|محلّ|mahall|dükkân
+a|مقاس|magâs|beden, ölçü
+a|ثوب|sôb|(erkek) uzun beyaz entari
+a|عباية|'abâye|abaya
+a|قميص|gamîs|gömlek
+a|بنطلون|bantalôn|pantolon
+a|فستان|fustân|elbise (kadın)
+a|جزمة|cazma|ayakkabı
+a|شنطة|şanta|çanta
+a|هدية|hadiyye|hediye
+u|سيّارة|sayyâra|araba
+u|تاكسي|tâksi|taksi
+u|مطار|matâr|havalimanı
+u|شارع|şâri'|cadde, sokak
+u|طريق|tarîg|yol
+u|زحمة|zahma|trafik, kalabalık
+u|محطّة|mahatta|istasyon; benzinlik
+u|مسجد|mescid|cami, mescit
+u|مستشفى|mustaşfa|hastane
+u|مدرسة|madrasa|okul
+u|مكتب|maktab|ofis, büro
+u|بنك|bank|banka
+u|فندق|fundug|otel
+u|مطعم|mat'am|restoran
+u|كوفي|kôfî|kafe
+u|لوكيشن|lokeyşın|konum
+u|باص|bâs|otobüs
+u|قطار|gitâr|tren
+u|طيّارة|tayyâra|uçak
+u|بنزين|banzîn|benzin
+u|موقف|môgif|otopark; durak
+u|مدينة|madîna|şehir
+u|حيّ|hayy|mahalle
+u|جامعة|câmi'a|üniversite
+u|شركة|şarika|şirket
+u|صرّاف|sarrâf|ATM, bankamatik
+u|حديقة|hadîga|park, bahçe
+u|بحر|bahr|deniz
+u|برّ|barr|çöl, kır (piknik yeri)
+u|تذكرة|tazkara|bilet
+u|جواز|cavâz|pasaport
+u|إقامة|igâma|oturma izni
+u|شرطة|şurta|polis
+u|ملعب|mal'ab|stadyum, saha
+k|أب|ab|baba
+k|أمّ|umm|anne
+k|أخو|ahû|erkek kardeş
+k|أخت|uht|kız kardeş
+k|ولد|veled|oğul; erkek çocuk
+k|بنت|bint|kız; kız çocuk
+k|زوج|zôc|koca, eş
+k|أهل|ehl|aile
+k|عيال|'iyâl|çocuklar
+k|صديق|sadîg|arkadaş
+k|خويّ|huvayy|arkadaş, kanka
+k|ضيف|dayf|misafir
+k|دكتور|daktôr|doktor
+k|اسم|ism|isim, ad
+k|مرة|mara|karı, eş
+k|طفل|tıfl|bebek, küçük çocuk
+k|جدّ|cadd|dede
+k|جدّة|cadda|nine, babaanne
+k|عمّ|'amm|amca
+k|خال|hâl|dayı
+k|عمّة|'amma|hala
+k|خالة|hâla|teyze
+k|ناس|nâs|insanlar
+k|شاب|şâbb|genç
+k|مدرّس|mudarris|öğretmen
+k|طالب|tâlib|öğrenci
+k|موظّف|muvazzaf|memur, çalışan
+k|مدير|mudîr|müdür
+k|سوّاق|savvâg|şoför
+k|عامل|'âmil|işçi
+k|بيّاع|bayyâ'|satıcı
+k|مهندس|muhandis|mühendis
+k|ممرّضة|mumarrida|hemşire
+k|عمر|'umr|yaş; ömür
+b|راس|râs|baş
+b|عين|'eyn|göz
+b|سنّ|sinn|diş
+b|يد|yed|el
+b|رجل|ricl|ayak, bacak
+b|بطن|batn|karın
+b|دوا|davâ|ilaç
+b|حرارة|harâra|ateş (hastalıkta)
+b|صداع|sudâ'|baş ağrısı
+b|مريض|marîd|hasta
+b|تعبان|ta'bân|yorgun; rahatsız
+b|موعد|mô'id|randevu
+b|وجه|vech|yüz
+b|أذن|izn|kulak
+b|خشم|haşm|burun
+b|فم|fam|ağız
+b|شعر|şa'r|saç
+b|رقبة|ragaba|boyun
+b|إصبع|isba'|parmak
+b|ركبة|rukba|diz
+b|ظهر|zahr|sırt, bel
+b|صدر|sadr|göğüs
+b|كتف|kitf|omuz
+b|قلب|galb|kalp
+b|زكام|zukâm|nezle
+b|كحّة|kahha|öksürük
+b|حساسية|hasâsiyye|alerji
+b|إسهال|ishâl|ishal
+b|جرح|curh|yara
+b|إسعاف|is'âf|ambulans
+b|صحّة|sıhha|sağlık
+f|كبير|kabîr|büyük
+f|صغير|sağîr|küçük
+f|زين|zeyn|iyi, güzel
+f|حلو|hilv|güzel, hoş; tatlı
+f|شين|şeyn|kötü, çirkin
+f|جديد|cedîd|yeni
+f|قديم|gadîm|eski
+f|سهل|sahl|kolay
+f|صعب|sa'b|zor
+f|بارد|bârid|soğuk
+f|نظيف|nazîf|temiz
+f|وسخ|vasıh|kirli
+f|مفتوح|maftûh|açık
+f|مسكّر|msakkar|kapalı
+f|كثير|kasîr|çok
+f|قليل|galîl|az
+f|مشغول|maşğûl|meşgul
+f|جاهز|câhiz|hazır
+f|ممكن|mumkin|mümkün; olur mu?
+f|لازم|lâzim|gerekli, lazım
+f|طويل|tavîl|uzun
+f|قصير|gasîr|kısa
+f|سريع|sarî'|hızlı
+f|بطيء|batî|yavaş
+f|دافي|dâfî|ılık, sıcacık
+f|مليان|malyân|dolu
+f|فاضي|fâdî|boş; boş vakti olan
+f|واجد|vâcid|çok, bol
+f|مهمّ|muhimm|önemli
+f|مستعجل|mista'cil|acelesi olan
+f|صحّ|sahh|doğru
+f|غلط|ğalat|yanlış
+f|ممنوع|mamnû'|yasak
+f|خربان|harbân|bozuk
+f|زعلان|za'lân|küs, üzgün
+f|فرحان|farhân|sevinçli
+f|مبسوط|mabsût|memnun, mutlu
+f|خايف|hâyif|korkmuş
+f|طفشان|tafşân|canı sıkılmış
+f|ثقيل|sagîl|ağır
+f|خفيف|hafîf|hafif
+f|قوي|gavî|güçlü
+f|ضعيف|da'îf|zayıf, güçsüz
+f|غني|ğanî|zengin
+f|فقير|fagîr|fakir
+f|لطيف|latîf|kibar, sevimli
+f|ذكي|zakî|zeki
+f|كسلان|kaslân|tembel
+f|نشيط|naşît|çalışkan, enerjik
+f|مؤدّب|mu'addab|terbiyeli
+f|عصبي|'asabî|sinirli
+f|هادي|hâdî|sakin
+f|ضيّق|dayyig|dar
+f|غريب|ğarîb|garip; yabancı
+f|طبيعي|tabî'î|normal, doğal
+r|أبيض|ebyad|beyaz
+r|أسود|esved|siyah
+r|أحمر|ahmar|kırmızı
+r|أخضر|ahdar|yeşil
+r|أزرق|azrag|mavi
+r|أصفر|asfar|sarı
+r|بنّي|bunnî|kahverengi
+r|رمادي|ramâdî|gri
+r|وردي|vardî|pembe
+r|برتقالي|burtugâlî|turuncu
+r|بنفسجي|banafsacî|mor
+r|ذهبي|zahabî|altın rengi
+r|لون|lôn|renk
+r|شمس|şams|güneş
+r|قمر|gamar|ay (gökteki)
+r|نجوم|nucûm|yıldızlar
+r|سما|semâ|gökyüzü
+r|مطر|matar|yağmur
+r|غبار|ğubâr|toz (fırtınası)
+r|هوا|hava|rüzgâr; hava
+r|جوّ|cavv|hava (durumu)
+r|حرّ|harr|sıcak hava
+r|برد|bard|soğuk hava
+r|رمل|raml|kum
+r|جبل|cebel|dağ
+r|نخلة|nahla|hurma ağacı
+r|شجرة|şacara|ağaç
+r|ورد|vard|gül, çiçek
+d|و|ve|ve
+d|بس|bes|ama; sadece; yeter
+d|عشان|'aşân|için; çünkü
+d|إذا|izâ|eğer, -ince
+d|مع|ma'a|ile, beraber
+d|بدون|bidûn|-sız, olmadan
+d|من|min|-den
+d|في|fî|-de, içinde
+d|فيه|fîh|var
+d|ما فيه|mâ fîh|yok
+d|مو|mû|değil
+d|كمان|kemân|de, da; ayrıca
+d|يعني|ya'nî|yani
+d|شوي|şvey|biraz
+d|أو|ev|veya
+d|لكن|lâkin|fakat
+d|لأنّ|li'enn|çünkü
+d|لو|lô|eğer, -sa
+d|إلين|ileyn|-e kadar
+d|حتى|hatta|bile; -e kadar
+d|ثمّ|summa|sonra, ardından
+d|على|'ala|üstünde
+d|عن|'an|hakkında
+d|حقّ|hagg|-nin, -e ait
+d|ما|mâ|(fiilden önce) -me, -ma
+d|كذا|keza|böyle, bu şekilde
+d|زيّ|zeyy|gibi
+d|كلّ|kull|her, hepsi
+d|شي|şey|şey, bir şey
+d|ولا شي|velâ şey|hiçbir şey
+d|أكثر|aksar|daha çok
+d|أقلّ|agall|daha az
+d|أحسن|ahsan|daha iyi
+d|مرّة|marra|çok (zeyn marra = çok iyi); bir kez
+d|تقريبا|tagrîben|yaklaşık
+d|بدل|badal|yerine
+d|غير|ğeyr|başka, -den başka
+d|إلا|illa|hariç, -den başka
+d|يا|yâ|ey, hey (seslenirken)`;
+
+const W=RAW.trim().split("\n").map((l,n)=>{const[c,ar,ok,tr]=l.split("|");return{n,c,ar,ok,tr}});
+const $=i=>document.getElementById(i);
+const esc=s=>s.replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const lat=s=>s.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/['’?]/g,"").replace(/ı/g,"i");
+const arn=s=>s.replace(/[\u064B-\u0652\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي");
+W.forEach(w=>{w.k=lat(w.tr+" "+w.ok)+" "+arn(w.ar)});
+
+let fav=new Set();
+try{fav=new Set(JSON.parse(localStorage.getItem("sa-fav")||"[]"))}catch(e){}
+const saveFav=()=>{try{localStorage.setItem("sa-fav",JSON.stringify([...fav]))}catch(e){}};
+
+let cat="all",voice=null;
+const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6-4.5-4.2 6.1-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
+
+const chips=[["all","Tümü"],["fav","Yıldızlılar"],...Object.entries(CATS)];
+const cnt=c=>c==="all"?W.length:c==="fav"?fav.size:W.filter(w=>w.c===c).length;
+function drawChips(){$("chips").innerHTML=chips.map(([k,t])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${esc(t)} · ${cnt(k)}</button>`).join("")}
+
+function draw(){
+  const q=$("q").value.trim(),ql=lat(q),qa=arn(q);
+  let rows=W.filter(w=>cat==="all"||(cat==="fav"?fav.has(w.ar):w.c===cat));
+  if(q)rows=rows.filter(w=>w.k.includes(ql)||w.k.includes(qa));
+  let html="",last="";
+  for(const w of rows){
+    if(cat==="all"&&!q&&w.c!==last){html+=`<h2>${esc(CATS[w.c])}</h2>`;last=w.c}
+    const on=fav.has(w.ar);
+    html+=`<div class="r${voice?" say":""}" data-n="${w.n}"><div><div class="tr">${esc(w.tr)}</div><div class="ok">${esc(w.ok)}</div></div><div class="ar" lang="ar">${esc(w.ar)}</div><button class="st" type="button" aria-label="Yıldızla" aria-pressed="${on}">${STAR}</button></div>`;
+  }
+  $("list").innerHTML=html||`<p class="empty">Bu aramayla eşleşen kelime yok.</p>`;
+  $("meta").textContent=`${rows.length} kelime gösteriliyor`;
+}
+
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;drawChips();draw();window.scrollTo({top:0})});
+$("q").addEventListener("input",draw);
+$("list").addEventListener("click",e=>{
+  const r=e.target.closest(".r");if(!r)return;const w=W[+r.dataset.n];
+  if(e.target.closest(".st")){
+    fav.has(w.ar)?fav.delete(w.ar):fav.add(w.ar);saveFav();
+    e.target.closest(".st").setAttribute("aria-pressed",fav.has(w.ar));drawChips();
+    if(cat==="fav")draw();return;
+  }
+  speak(w.ar.split(" – ")[0]);
+});
+
+let utt=null,tt=0;
+function note(t){const n=$("note");n.textContent=t;n.hidden=false;clearTimeout(tt);tt=setTimeout(()=>{n.hidden=true},3500)}
+function arVoice(){
+  try{const v=speechSynthesis.getVoices().filter(x=>/^ar/i.test(x.lang));return v.find(x=>/SA/i.test(x.lang))||v[0]||null}catch(e){return null}
+}
+function speak(text){
+  if(!voice){note("Bu tarayıcı sesli okumayı desteklemiyor.");return}
+  try{
+    const s=speechSynthesis;
+    if(s.speaking||s.pending)s.cancel();
+    s.resume();
+    utt=new SpeechSynthesisUtterance(text);
+    const v=arVoice();
+    if(v)utt.voice=v;
+    utt.lang=v?v.lang:"ar-SA";
+    utt.rate=.85;
+    utt.onerror=e=>{if(e.error!=="interrupted"&&e.error!=="canceled")note("Ses çalınamadı. Cihazında Arapça ses yüklü olmayabilir.")};
+    s.speak(utt);
+  }catch(err){note("Ses çalınamadı.")}
+}
+if("speechSynthesis" in window){voice=true;try{speechSynthesis.getVoices();speechSynthesis.addEventListener("voiceschanged",()=>{})}catch(e){}}
+
+const start=d=>{if(d&&d.q)$("q").value=d.q;if(d&&d.c&&(d.c in CATS||d.c==="all"||d.c==="fav"))cat=d.c;drawChips();draw()};
+start({});
+if("serviceWorker" in navigator&&location.protocol!=="file:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+}
+</script>
+</body>
+</html>
