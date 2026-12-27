@@ -1,6 +1,6 @@
 // Sözlüğü internetsiz çalıştıran servis çalışanı.
 // Sözlükte değişiklik yapınca SURUM'ü artır (v2, v3 ...): telefonlar yeni sürümü indirir.
-const SURUM = "sozluk-v1";
+const SURUM = "sozluk-v2";
 const DOSYALAR = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 const FONT = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
 
